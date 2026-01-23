@@ -1,0 +1,7 @@
+{
+  "Group": "HySchematics",
+  "Name": "HySchematics",
+  "Version": "1.0.0",
+  "Main": "com.hyschematics.HySchematics",
+  "IncludesAssetPack": true
+}

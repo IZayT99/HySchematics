@@ -1,0 +1,200 @@
+$C = "../Common.ui";
+
+@ListItemStyle = TextButtonStyle(
+  Default: (Background: #1e2832, LabelStyle: (FontSize: 14, TextColor: #ffffff, VerticalAlignment: Center)),
+  Hovered: (Background: #2a3542, LabelStyle: (FontSize: 14, TextColor: #ffffff, VerticalAlignment: Center)),
+  Pressed: (Background: #3a4a5a, LabelStyle: (FontSize: 14, TextColor: #ffffff, VerticalAlignment: Center))
+);
+
+@SelectedListItemStyle = TextButtonStyle(
+  Default: (Background: #3a7bd5, LabelStyle: (FontSize: 14, TextColor: #ffffff, VerticalAlignment: Center, RenderBold: true)),
+  Hovered: (Background: #4a8be5, LabelStyle: (FontSize: 14, TextColor: #ffffff, VerticalAlignment: Center, RenderBold: true)),
+  Pressed: (Background: #2a6bc5, LabelStyle: (FontSize: 14, TextColor: #ffffff, VerticalAlignment: Center, RenderBold: true))
+);
+
+$C.@PageOverlay #MainPage {
+  LayoutMode: Middle;
+  Anchor: (Top: 0);
+
+  $C.@DecoratedContainer {
+    Anchor: (Top: 0, Width: 700, Height: 650);
+
+    #Title {
+      $C.@Title {
+        @Text = "HySchematics";
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Full: 16);
+      FlexWeight: 1;
+
+      Group #SchematicList {
+        FlexWeight: 1;
+        LayoutMode: TopScrolling;
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+        TextButton #SchematicItem1 {
+          Text: "Schematic 1";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem2 {
+          Text: "Schematic 2";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem3 {
+          Text: "Schematic 3";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem4 {
+          Text: "Schematic 4";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem5 {
+          Text: "Schematic 5";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem6 {
+          Text: "Schematic 6";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem7 {
+          Text: "Schematic 7";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem8 {
+          Text: "Schematic 8";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem9 {
+          Text: "Schematic 9";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem10 {
+          Text: "Schematic 10";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem11 {
+          Text: "Schematic 11";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem12 {
+          Text: "Schematic 12";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem13 {
+          Text: "Schematic 13";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem14 {
+          Text: "Schematic 14";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem15 {
+          Text: "Schematic 15";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem16 {
+          Text: "Schematic 16";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem17 {
+          Text: "Schematic 17";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem18 {
+          Text: "Schematic 18";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem19 {
+          Text: "Schematic 19";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+
+        Group { Anchor: (Height: 6); }
+
+        TextButton #SchematicItem20 {
+          Text: "Schematic 20";
+          Anchor: (Height: 44);
+          Style: @ListItemStyle;
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}
